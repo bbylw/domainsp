@@ -678,11 +678,6 @@
           "icon": "fa-solid fa-closed-captioning"
         },
         {
-          "title": "runs-on 免费域名",
-          "url": "https://runs-on.dev/",
-          "icon": "fa-solid fa-terminal"
-        },
-        {
           "title": "webhostmost网站托管",
           "url": "https://www.webhostmost.com/",
           "icon": "fa-solid fa-web-awesome"
@@ -988,6 +983,11 @@
       "title": "Zerexa Domains 免费域名",
       "url": "https://nic.fj.kg/",
       "icon": "fa-solid fa-globe"
+    },
+    {
+      "title": "runs-on 免费域名",
+      "url": "https://runs-on.dev/",
+      "icon": "fa-solid fa-terminal"
     },
     {
       "title": "dns.he域名托管",
